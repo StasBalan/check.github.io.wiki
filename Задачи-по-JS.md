@@ -1,38 +1,45 @@
-// Number.prototype.plus = function (value) {
-// 	return this + value;
-// }
+<details>
+  <summary>
+    (1).plus(2).minus(1).mull(2)
+  </summary>
+  <div>
+    Number.prototype.plus = function (value) {
+        return this + value;
+    }
 
-// Number.prototype.minus = function (value) {
-// 	return this - value;
-// }
+    Number.prototype.minus = function (value) {
+	return this - value;
+    }
 
-// Number.prototype.mull = function (value) {
-// 	return this * value;
-// }
+    Number.prototype.mull = function (value) {
+ 	return this * value;
+    }
+    console.log((1).plus(2).minus(1).mull(2));
+  </div>
+</details>
 
-// console.log((1).plus(2).minus(1).mull(2));
 
 
 
 
-// function fact(n) {
-// 	if(n!=1) {
-// 		return n * fact(n-1);
-//     }else{
-// 		return n;
-// 	} 
+ function fact(n) {
+ 	if(n!=1) {
+ 		return n * fact(n-1);
+    }else{
+ 		return n;
+	} 
 	
-// }
+ }
 
-// console.log(fact(1));
-
-
+ console.log(fact(1));
 
 
-// var arr = ['a', 'b', 'c', 'd', 'e'];
-// function bagration() {
-// 	return arr.reduceRight((acam, value) =>{
-// 		return {[value]: acam};
-// 	}, null);
-// }
-// console.log(bagration());
+
+
+ var arr = ['a', 'b', 'c', 'd', 'e'];
+ function bagration() {
+ 	return arr.reduceRight((acam, value) =>{
+ 		return {[value]: acam};
+ 	}, null);
+ }
+ console.log(bagration());
