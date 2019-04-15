@@ -25,7 +25,7 @@
   <summary>
     fact(5)
   </summary>
-  <div>
+  <code>
     function fact(n) {
       if(n!=1) {
  	return n * fact(n-1);
@@ -34,7 +34,7 @@
       }
     }
    console.log(fact(1));
-  </div>
+  </code>
 </details>
 
 
