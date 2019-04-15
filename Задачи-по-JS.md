@@ -3,8 +3,9 @@
     (1).plus(2).minus(1).mull(2)
   </summary>
   <div>
+<code>
     Number.prototype.plus= function (value) {
-	return this - value;
+	return this + value;
     }
 
     Number.prototype.minus = function (value) {
@@ -15,6 +16,7 @@
  	return this * value;
     }
     console.log((1).plus(2).minus(1).mull(2));
+</code>
   </div>
 </details>
 
