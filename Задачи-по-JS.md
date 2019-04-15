@@ -37,19 +37,6 @@
   </code></pre>
 </details>
 
-<p><code>
-    function checkParent (src, dest) {<Br>
-     while (src != null) {<Br>
-       if (src.tagName == dest) return src<Br>
-        src = src.parentElement<Br>
-     }<Br>
-     return null<Br>
-    }</code></p>
-
-
- 
-
-
 
  var arr = ['a', 'b', 'c', 'd', 'e'];
  function bagration() {
