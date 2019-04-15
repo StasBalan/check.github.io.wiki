@@ -1,5 +1,11 @@
-<details>
-  <summary>
-   ООП
-  </summary>
-</details>
+<h1>
+  <a href = 'https://github.com/StasBalan/check.github.io/wiki/Title'>ООП</a>
+</h1>
+
+<h1>
+  <a href = 'https://github.com/StasBalan/check.github.io/wiki/Title'>GIT COMMANDS</a>
+</h1>
+
+<h1>
+  <a href = 'https://github.com/StasBalan/check.github.io/wiki/Title'>ЗАДАЧИ ПО JS</a>
+</h1>
