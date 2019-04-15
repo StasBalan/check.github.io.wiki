@@ -26,13 +26,13 @@
     fact(5)
   </summary>
   <code>
-    function fact(n) {<br>
-      if(n!=1) {<br>
- 	return n * fact(n-1);<br>
-      }else{<br>
-        return n;<br>
-      }<br>
-    }<br>
+    function fact(n) {<Br>
+      if(n!=1) {<Br>
+ 	return n * fact(n-1);<Br>
+      }else{<Br>
+        return n;<Br>
+      }<Br>
+    }<Br>
    console.log(fact(1));
   </code>
 </details>
