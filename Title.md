@@ -1,12 +1,12 @@
 <details>
-  <span>Полиморфизм</span>
+  <summary>Полиморфизм</summary>
   <div>
     sdfksdfafsdf
   </div>
 </details>
 
 <details>
-  <span>Полиморфизм</span>
+  <summary>Полиморфизм</summary>
   <div>
     sdfksdfafsdf
   </div>
