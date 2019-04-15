@@ -63,14 +63,14 @@
       let res = 0;
 
       function f(num){
-	let b = num % 10;
-	let c = (num - b) / 10;
-	res += b;
-	if(c !== 0 ) {
-		res*=10;
-		return f(c);
-	}
-	return res;
+	   let b = num % 10;
+	   let c = (num - b) / 10;
+	   res += b;
+	   if(c !== 0 ) {
+	    res*=10;
+	    return f(c);
+	   }
+	   return res;
       }
       return f(numb);
     }
