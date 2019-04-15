@@ -60,9 +60,9 @@
   </summary>
   <pre><code>
     function reverse(numb) {
-let res = 0;
+      let res = 0;
 
-function f(num){
+      function f(num){
 	let b = num % 10;
 	let c = (num - b) / 10;
 	res += b;
@@ -71,13 +71,10 @@ function f(num){
 		return f(c);
 	}
 	return res;
-	
-}
-
-return f(numb);
-}
-
-reverse(12334);
+      }
+      return f(numb);
+    }
+    reverse(12334);
   </code></pre>
 </details>
 
