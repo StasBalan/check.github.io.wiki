@@ -19,10 +19,12 @@
 </details>
 
 
-
-
-
- function fact(n) {
+<details>
+  <summary>
+    fact(5)
+  </summary>
+  <div>
+    function fact(n) {
  	if(n!=1) {
  		return n * fact(n-1);
     }else{
@@ -32,7 +34,11 @@
  }
 
  console.log(fact(1));
+  </div>
+</details>
 
+
+ 
 
 
 
