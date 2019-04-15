@@ -3,7 +3,7 @@
     (1).plus(2).minus(1).mull(2)
   </summary>
   <div>
-<code>
+<pre><code>
     Number.prototype.plus= function (value) {
 	return this + value;
     }
@@ -16,7 +16,7 @@
  	return this * value;
     }
     console.log((1).plus(2).minus(1).mull(2));
-</code>
+</code></pre>
   </div>
 </details>
 
@@ -25,7 +25,7 @@
   <summary>
     fact(5)
   </summary>
-  <code>
+  <pre><code>
     function fact(n) {<Br>
       if(n!=1) {<Br>
  	return n * fact(n-1);<Br>
@@ -34,7 +34,7 @@
       }<Br>
     }<Br>
    console.log(fact(1));
-  </code>
+  </code></pre>
 </details>
 
 <p><code>
