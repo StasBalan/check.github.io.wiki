@@ -38,10 +38,18 @@
 </details>
 
 
- var arr = ['a', 'b', 'c', 'd', 'e'];
- function bagration() {
+<details>
+  <summary>
+    {a:{b:{c:{d:{e:null}}}}}
+  </summary>
+  <pre><code>
+    var arr = ['a', 'b', 'c', 'd', 'e'];
+    function newObj() {
  	return arr.reduceRight((acam, value) =>{
  		return {[value]: acam};
  	}, null);
- }
- console.log(bagration());
+    }
+ console.log(newObj());
+  </code></pre>
+</details>
+ 
