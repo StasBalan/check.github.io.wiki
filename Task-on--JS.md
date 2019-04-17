@@ -78,3 +78,31 @@
   </code></pre>
 </details>
 
+
+<details>
+  <summary>
+    myFunc(add)(1)(2) && myFunc(mul)(3)(2)
+  </summary>
+  <pre><code>
+    function myFunc(callback) {
+	return function(a) {
+		return function(b) {
+			return callback(a, b);
+		}
+	}
+}
+
+function add(a, b) {
+    return a + b;
+}
+
+function mul(a, b) {
+    return a * b;
+}
+
+console.log(myFunc(add)(1)(2));  //3
+console.log(myFunc(mul)(3)(2));
+  </code></pre>
+</details>
+ 
+
