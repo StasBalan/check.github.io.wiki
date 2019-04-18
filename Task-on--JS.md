@@ -146,3 +146,33 @@ console.log(getSum(tree));
 </details>
 
 
+<details>
+  <summary>
+    generator.next()
+  </summary>
+  <pre><code>
+    function makeGenerator(arr) {
+var index = 0;
+	var obj = {
+		next() {
+			index++;
+			if(index <= arr.length) {
+				console.log(arr[index-1]);
+			}else {
+				console.log('complete');
+			}
+		}
+	}
+	return obj;
+}
+
+var generator = makeGenerator([1, 2, 3]);
+		generator.next();
+		generator.next();
+		generator.next();
+		generator.next();
+		generator.next();
+		generator.next();
+  </code></pre>
+</details>
+
