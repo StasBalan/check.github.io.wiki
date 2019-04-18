@@ -180,7 +180,7 @@ var generator = makeGenerator([1, 2, 3]);
 
 <details>
   <summary>
-    generator.next()
+    sum(1)(2)(4)(5)
   </summary>
   <pre><code>
    function sum (a) {
