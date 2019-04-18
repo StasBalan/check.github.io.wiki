@@ -292,3 +292,17 @@ polindrom(str);
   </code></pre>
 </details>
 
+
+<details>
+  <summary>
+    a.duplicate()
+  </summary>
+  <pre><code>
+   const a = [1, 2, 3];
+Array.prototype.duplicate = function(a) {
+	return this.concat(this);
+}
+console.log(a.duplicate());
+  </code></pre>
+</details>
+
