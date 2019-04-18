@@ -106,3 +106,43 @@ console.log(myFunc(mul)(3)(2));
 </details>
  
 
+<details>
+  <summary>
+    ДЕРЕВО
+  </summary>
+  <pre><code>
+    var sum = 0;
+function getSum(obj) {
+	sum += obj.valueNode;
+	if(obj.next !== null) {
+		for(var i = 0; i < obj.next.length; i++) {
+			getSum(obj.next[i]);
+		}
+	}
+	return sum;
+}
+
+let tree = {
+	valueNode: 1,
+	next: [
+			{
+				valueNode: 3,
+				next: [
+					{
+						valueNode: 8,
+						next: null
+					}
+				]
+			},
+			{
+				valueNode: 2,
+				next: null
+			}
+		]
+};
+
+console.log(getSum(tree));
+  </code></pre>
+</details>
+
+
