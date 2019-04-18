@@ -202,3 +202,28 @@ var generator = makeGenerator([1, 2, 3]);
 console.log(sum(1)(2)(4)(5));
   </code></pre>
 </details>
+
+
+
+<details>
+  <summary>
+    sum(5)(-1)(2)()
+  </summary>
+  <pre><code>
+   function sum(a) {
+
+  var currentSum = a;
+
+  return function (b) {
+  	if(b) {
+    	return sum(currentSum + b);
+  	}else {
+  		return currentSum;
+  	} 
+  }
+}
+
+console.log(sum(1)(2)());
+console.log(sum(5)(-1)(2)());
+  </code></pre>
+</details>
