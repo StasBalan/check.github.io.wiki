@@ -176,3 +176,29 @@ var generator = makeGenerator([1, 2, 3]);
   </code></pre>
 </details>
 
+
+
+<details>
+  <summary>
+    generator.next()
+  </summary>
+  <pre><code>
+   function sum (a) {
+	var current = a;
+
+	function foo(b) {
+		current += b 
+		return foo;
+	}
+
+	foo.toString = function() {
+		return current;
+	}
+
+	return foo;
+}
+
+
+console.log(sum(1)(2)(4)(5));
+  </code></pre>
+</details>
