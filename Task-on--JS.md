@@ -227,3 +227,47 @@ console.log(sum(1)(2)());
 console.log(sum(5)(-1)(2)());
   </code></pre>
 </details>
+
+
+
+<details>
+  <summary>
+    ЗАПРОС К СЕРВЕРУ
+  </summary>
+  <pre><code>
+   function get(url) {	
+	return new Promise((res, rej) => {
+		var xhr = new XMLHttpRequest();
+		xhr.open('GET', url, true);
+		xhr.addEventListener('load', function() {
+			if(xhr.status < 400) {
+				res(xhr.response);
+			}else {
+				rej(new Error('Failed: ' + xhr.statusText));
+			}
+		});
+		xhr.addEventListener('error', function() {
+			rej(new Error('network Error'));
+		});
+		xhr.send();
+	});
+}
+
+get('https://jsonplaceholder.typicode.com/posts?userId=1')
+	.then(text => {
+		const block = JSON.parse(text);
+		add(block);
+	})
+	.catch(error => {console.log(error)});
+
+function add(block) {
+	console.log(block);
+	for(let i = 0; i < block.length; i++){
+		var sd = block[i].title;
+		console.log(sd);
+		var div = document.getElementById('muIP');
+		div.innerHTML += `<li>${sd}</li>`;
+	}
+}
+  </code></pre>
+</details>
