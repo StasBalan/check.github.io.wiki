@@ -271,3 +271,24 @@ function add(block) {
 }
   </code></pre>
 </details>
+
+
+
+<details>
+  <summary>
+    polindrom(str)
+  </summary>
+  <pre><code>
+   var str = 'asdsa';
+function polindrom(str) {
+  var str1 = str.split('').reverse().join('');
+  if(str === str1) {
+    console.log('Poli');
+  }else {
+    console.log('net');
+  }
+}
+polindrom(str);
+  </code></pre>
+</details>
+
